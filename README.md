@@ -35,10 +35,10 @@
 
 ---
 <p align="center">
-  <img src="https://img.shields.io/badge/Estudando_agora-%F0%9F%92%BB_Análise_e_Desenvolvimento_de_Sistemas-ff69b4?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Estudando_agora-%F0%9F%92%BB_Análise_e_Desenvolvimento_de_Sistemas-%230077B5?style=for-the-badge&logoColor=white" />
 </p>
 
 ---
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=EstvsBahh&color=ff79c6&style=flat-square&label=VISITAS" />
+  <img src="https://komarev.com/ghpvc/?username=EstvsBahh&%230077B5&style=flat-square&label=VISITAS" />
 </p>
