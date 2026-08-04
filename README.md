@@ -1,4 +1,4 @@
-# Olá! Eu sou a Bárbara 💜
+# Olá! Eu sou a Bárbara💕
 
 <p align="center">Sou estudante de Análise e Desenvolvimento de Sistemas e utilizo este espaço para reunir projetos, exercícios e trabalhos que refletem minha jornada de aprendizado.</p>
   
