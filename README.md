@@ -6,18 +6,13 @@
   
 ---
   
-## 📊 Minhas estatísticas no GitHub
 <div align="center">
-  
-  <!-- GitHub Stats -->
-  <img height="160em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=EstvsBahh&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+  <!-- GitHub Stats básico -->
+  <img src="https://github-readme-stats.vercel.app/api?username=EstvsBahh&show_icons=true&theme=radical"/>
   
   <!-- Linguagens mais usadas -->
-  <img height="160em" src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=EstvsBahh&layout=compact&langs_count=7&theme=radical"/>
-  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EstvsBahh&layout=compact&langs_count=7&theme=radical"/>
 </div>
-
----
 
 ## 👾 Tecnologias que estou aprendendo
 <div style="display: inline_block"><br>
@@ -32,7 +27,7 @@
 
 ## 🚀 Onde me encontrar
 <div>
-  <a href="www.linkedin.com/in/bárbara-ferreira-esteves" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+  <a href="https://www.linkedin.com/in/bárbara-ferreira-esteves" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
   <a href="mailto:barbaraesteves56@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-%23E4405F?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 </div>
 
