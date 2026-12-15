@@ -11,14 +11,14 @@
 
 ---
 
-## 👩‍💻 Sobre mim
+## Sobre mim
 
-- Aprendiz de Análise de Dados (SENAI), atuando na área de Inteligência Florestal da Eldorado Brasil.
+- Aprendiz de Análise de Dados e Inteligência Florestal.
 - Construo pipelines de dados em Python, fluxos orquestrados e painéis para acompanhar a operação.
 - Cursando Análise e Desenvolvimento de Sistemas, com projetos de banco de dados, back-end e orientação a objetos.
 - Aqui reúno os projetos que mostram o que sei fazer e o que venho aprendendo.
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 **Dados e automação**
 
@@ -45,7 +45,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
@@ -56,7 +56,7 @@
 | [**movimentador_de_contas**](https://github.com/EstvsBahh/movimentador_de_contas) | Banco para um hospital fictício com controle de acesso, auditoria, simulação de ataque e consultas forenses | PostgreSQL |
 | [**POO_Trabalho1_Ficcao_Cientifica**](https://github.com/EstvsBahh/POO_Trabalho1_Ficcao_Cientifica) | RPG cyber-western em Python desenvolvido em equipe, aplicando orientação a objetos | Python |
 
-## 📫 Contato
+## Contato
 
 <a href="https://www.linkedin.com/in/b%C3%A1rbara-ferreira-esteves" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:barbaraesteves56@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-%23E4405F?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
